@@ -1,5 +1,5 @@
 Zomato Delivery Operations Analysis
-
+![Zomato Dashboard](Screenshot%202026-12-17%20201624.png)
 Project Overview
 
 This project analyzes Zomato delivery operations using Microsoft Excel. The main objective is to understand delivery performance and identify factors that affect delivery time.
